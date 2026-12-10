@@ -4,6 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # SITE_URL is a public canonical origin, not a secret.
+  SECRETS_SCAN_OMIT_KEYS = "SITE_URL"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
